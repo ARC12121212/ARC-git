@@ -1,0 +1,3 @@
+## Rebuild v298 from private materials
+
+The previous [v296 full-buildable archive](https://drive.google.com/file/d/1xWVQVRf6HcKuDKa2LedWZSw4CO5zEj4e/view) was not independently validated. The [v296→v298 exact source patch archive](https://drive.google.com/file/d/1p5quxpy5d2YLdWlVV0cBqw-CnspU25dH/view) contains the nine source changes derived from the Sites Git diff. Apply the patch to the matching source version and verify the build in staging. The [v298 deployed build archive](https://drive.google.com/file/d/1oXGGhnR1fF3I2XPYzqFVRwsBgzos5dJ2/view) is separate for owner-authorized use. All Drive files remain private and should not be redistributed without the owner's approval.
