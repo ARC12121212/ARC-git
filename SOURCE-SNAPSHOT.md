@@ -1,0 +1,4 @@
+# ARC v298 source snapshot
+Original Sites source commit: 26776d4074f6910f65c97a1743b245608589edc9.
+
+Private code archive only; this is not a standalone deploy or live database backup. The source snapshot intentionally excludes protected course payloads, study-bank/catalog JSON, raw content, development/curation audit records, private sample files, large media assets, APKs, and generated release contents. No credentials, database dumps or uploaded reviewee files are included. Build scripts and migrations are retained but a build needs the excluded production assets/content supplied separately from the access-controlled original source, and secrets configured by the owner; do not use placeholder data in production. For a full release, use the separately archived authorized Sites build/release package. Do not restore into live production automatically. Use the existing provider's private original source and approved runtime bindings to reproduce the release.
