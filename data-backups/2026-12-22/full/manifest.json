@@ -1,0 +1,309 @@
+{
+  "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc",
+  "bytes": 284424209,
+  "sha256": "e01476e9cc1da95568061265bcd8e09b538db25e63cb89fe3d199e57ae519f06",
+  "format": "ARCENC1 AES-256-GCM",
+  "notes": "Authoritative ARC app backup export from Dec 22, 22:26 PH (51 tables plus 102 media objects). This is an encrypted recovery archive, not a current provider dump or a restore operation.",
+  "parts": [
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-00",
+      "size": 5800000,
+      "sha256": "fb7e82867045ca26b4453825cfa83c0ef7de2c9d38bd7300507fb3538e050566",
+      "git_blob_sha": "42a9adca7b7071a46c27e55d56d5f69cc6262544"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-01",
+      "size": 5800000,
+      "sha256": "ccafcb6bbf6f647dc105bd63a2daae039eb199b52248109b1ac4b111dcb707c8",
+      "git_blob_sha": "f8739c39b68eb498fbb6a62d68ee4056a340a419"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-02",
+      "size": 5800000,
+      "sha256": "83ce318a9bd612c32ff247cf35e7bbd00317923c2c949eaea83c8b9815996ec7",
+      "git_blob_sha": "22bb861bd962443e60af5fe36b95a0bbabd1edf5"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-03",
+      "size": 5800000,
+      "sha256": "f06a8d38e4aa02e05f2b793395e1169c541a67612a1dd9139b42e625cf192e62",
+      "git_blob_sha": "3656ca423f5da5db2dee4aecd5a9455cedc81835"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-04",
+      "size": 5800000,
+      "sha256": "df074da47c8db09029fa36b57b744a67ca421df63f6874b0bdc69d7300f51169",
+      "git_blob_sha": "d3b019a503c98fba02afecf37bc9da794db41808"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-05",
+      "size": 5800000,
+      "sha256": "64b17bc8e34a30b4880dba040c5a484a67a8bb39490e8bba0a6dfe478cc11dd9",
+      "git_blob_sha": "f2b4df523a24ddb62e902455fe0063835f42e3a3"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-06",
+      "size": 5800000,
+      "sha256": "e8136cfd7baee891f4608cc2d9f23d614b5105738e990d34233e638434231f58",
+      "git_blob_sha": "4614f99fb1248ea10c94de8c8acd5560c7a5462d"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-07",
+      "size": 5800000,
+      "sha256": "3346104960fe4ab2c41eadd471f35f7936620111d5544a03091c5051818693c3",
+      "git_blob_sha": "0e6b79df3761444aa71c8b74d45d74108c786f52"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-08",
+      "size": 5800000,
+      "sha256": "4dfad3c15c894c1f6f8be07a4b507deaa818c3729c8052b126088de0c85eb095",
+      "git_blob_sha": "29b221db4abe92c6f10678417734e060d4af8e0f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-09",
+      "size": 5800000,
+      "sha256": "0a0f36c62d6a8c27178c112f3f332008095ec6fc30db3a2580d6e35a8d87aaff",
+      "git_blob_sha": "ba2e2d9c8b1f384f7418c3dfcfafc18cd21d5a2a"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-10",
+      "size": 5800000,
+      "sha256": "7cc8ced69b8ff7cd75425a70d18dd388dd1bebbe9edce5ae011dd32baa1698a7",
+      "git_blob_sha": "96ad71013981a3b0a0a0f6a5b902ee09bde5e7f6"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-11",
+      "size": 5800000,
+      "sha256": "9eb0a680feb3c4271a1b5f28cd6e9417df3a2cbe54a6c8317a66d153c82975f0",
+      "git_blob_sha": "e01aa0a520b16747322e3dd285660cde5f5abfb0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-12",
+      "size": 5800000,
+      "sha256": "048e4ba31d53b9a3f556e8d3f8debecfd4936de2b60846898f15380349411dd9",
+      "git_blob_sha": "369fc515ae9d13b28d03667f031e45904ac28a4a"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-13",
+      "size": 5800000,
+      "sha256": "39f378bda7ff1d17771a7a4c2ead1c6d1ac5e0e8bed7b4d55dd27626f587113e",
+      "git_blob_sha": "26c3a96f346ab03927a7db6298c88966f97de93f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-14",
+      "size": 5800000,
+      "sha256": "6a1d229309521e3a65dddb38a0906ab7c0d50078429d79bb6baa15c1038e940c",
+      "git_blob_sha": "a24869a481eaca218526252c3c89bf5f87ca28f3"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-15",
+      "size": 5800000,
+      "sha256": "ffce3a77a05d76fc9e92d3b5b8946cf0706c25b7f539188864b0d00482b0b6cd",
+      "git_blob_sha": "f0ab0b0f9711faa467a9139109c0d2be50d7c7fd"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-16",
+      "size": 5800000,
+      "sha256": "110c3babb3ae550d34680edbd0bc12450357e1cb3f1ce37621db72de53be0679",
+      "git_blob_sha": "7ddb83187ef447e7130f2e81d5c7ebf723015497"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-17",
+      "size": 5800000,
+      "sha256": "11199b1e8de1cff31f3a48b048f878443cc2266849025fc4dabeb459e96a4c64",
+      "git_blob_sha": "fcbece48ba28c210d1adf44af30697a94e9e97f0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-18",
+      "size": 5800000,
+      "sha256": "0c5bba3ba5167367c97b206965b7e5de85337b46e8e6bd3261b0de3b0042ea4c",
+      "git_blob_sha": "6531438a94ba66ca44a4272be702821d0f79672f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-19",
+      "size": 5800000,
+      "sha256": "1db9a8389062269c8119a146376b337d5cdedef47c4d945b0876141f2d2b38c1",
+      "git_blob_sha": "d421c155ecc037f032b4447c6491d0650114451f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-20",
+      "size": 5800000,
+      "sha256": "86a98ea9c9dcd7899665937f82697f909bb06bef1e3828068735fdb1c86a1c40",
+      "git_blob_sha": "2c6cc31d1550a4a5e1d8061bc2e52e27beef9359"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-21",
+      "size": 5800000,
+      "sha256": "b65bac86e74ef41b0b712d7fc8342aad8c6df4c0772cadb257d27772144b7268",
+      "git_blob_sha": "18eda9f09e97285eca9384a6d053c7554bb0d99d"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-22",
+      "size": 5800000,
+      "sha256": "69b5484d5fea286fcc019bcf9fb9d83d57ef57c81223aa409f0ebc382353dc6b",
+      "git_blob_sha": "a01c91c01a1b4cc6f39f3f792b39cf67914ef470"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-23",
+      "size": 5800000,
+      "sha256": "6302e757d5feaf5738cb736cb30329d9505bd5ee78cbd04774b88eca5b76843c",
+      "git_blob_sha": "195e56af4d96098b8693cd1c9add325d620e100f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-24",
+      "size": 5800000,
+      "sha256": "128c6d553ad9eac0169eb65220a86c705e4b5ac57d19a3d9456389286e049790",
+      "git_blob_sha": "6323f7281bd5b0958889f0e6d228944e3bdae3dc"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-25",
+      "size": 5800000,
+      "sha256": "ffe13a71fea94f3b855b5376656a7bc80e1e2d1d019b34ec9ac846d02355e87f",
+      "git_blob_sha": "9908b9dd8d13f236df64efafe0b3deb786283e9e"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-26",
+      "size": 5800000,
+      "sha256": "a7fa59cd5bfd478c668c5fb24aa48badd3f454d8813123a67e487e6c118b42d6",
+      "git_blob_sha": "a2ef11d73665b3f73262c35e096b48234f4f63e0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-27",
+      "size": 5800000,
+      "sha256": "fd60027339bfd9c0640d2811742e448e666b2ff2699d5533980571a93a0f7de0",
+      "git_blob_sha": "f02d107abfc48fbbb6faa482c537dc6c8bafa278"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-28",
+      "size": 5800000,
+      "sha256": "1192a9c49c953897eaee99b086f566af0cdaaf8b6aa7ee5d35d9c60f9d584930",
+      "git_blob_sha": "eee5f7a1e61181d8ffb1a2a194ebe0cb35fef7e0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-29",
+      "size": 5800000,
+      "sha256": "47f036b321e552ae58ccf97b3d84e6ed094636c5864b8114dd3603b4dd97e5c2",
+      "git_blob_sha": "55132b0069cfc863ed3bb363b1202836d03f65e0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-30",
+      "size": 5800000,
+      "sha256": "eb123eb92dafce94c9e8142200b275467ef7ec906b2315f07afdef439d972ec9",
+      "git_blob_sha": "2aa9259fef5ea546fc60c37beb522525f3b4a021"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-31",
+      "size": 5800000,
+      "sha256": "1c5cb4c1df5c6576e07e10b0d10f9892dc602f03c55d01e54dcaf6795de9d154",
+      "git_blob_sha": "de0e3691f6409377c6ebeddf3c40e8322e22a114"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-32",
+      "size": 5800000,
+      "sha256": "1774f7f031d4e3052a6aab51ebc0b0cf0b3dca956e9b1579fd20aab9e350a378",
+      "git_blob_sha": "eb0412d31960ad0f6157fb63c3e2dce168829a78"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-33",
+      "size": 5800000,
+      "sha256": "9197e0c77a5e644234ca511bb4a6a5389db1a1ad8ad1519c2027bad028dca582",
+      "git_blob_sha": "dd33f1222d1b183799bae371fd7142abbbbccd38"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-34",
+      "size": 5800000,
+      "sha256": "db21ca5b462a658667fb9b8de4c61ba24f22b2fe1077702a88a787f7e2cda0bb",
+      "git_blob_sha": "c527e81dd2a261e97c870035c6346197bf534883"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-35",
+      "size": 5800000,
+      "sha256": "5693e83b9ac5047bf28b1f086535e1776ad6c3617814a5e36a3b17abccaa9d56",
+      "git_blob_sha": "fdcef106c1c09bf8592cd2a95c3f5e44efee70ac"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-36",
+      "size": 5800000,
+      "sha256": "d9afd9595288dd4c64521b6b79ca7d30cb252b1736e731c15b4f8440498d0502",
+      "git_blob_sha": "0eae78ba87a7333d839578eee6c562a6b7e77fd1"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-37",
+      "size": 5800000,
+      "sha256": "0289989070e2d50d1713911e1e4efb735b1d96436c7a77c5a01e01844f5957d9",
+      "git_blob_sha": "fbad495ebd49dffaac334320dc74fa2c90620cfc"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-38",
+      "size": 5800000,
+      "sha256": "10f3c7216c08ace02e075632349128881efb46c07e12da71175f920b592e4c81",
+      "git_blob_sha": "c6b25c5b553f83aac94ea145c50cf7ffb7160b4f"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-39",
+      "size": 5800000,
+      "sha256": "704dab9742ee3c971965da3090e1c4b7ad9b1728100bc38a07f96b5f2fc8f3b7",
+      "git_blob_sha": "d11349991927bf6aa84519baa1ec3a0ffe7cf618"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-40",
+      "size": 5800000,
+      "sha256": "274ee79cc7d7da27697bef46c06f9e53a15021c5d093b1e357e473cf07e301f3",
+      "git_blob_sha": "2faf567ffb2defc774a719c1827cae183be2dede"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-41",
+      "size": 5800000,
+      "sha256": "30d453567948f953df8c4a9451d5684ac6dd7b4a05306a0411947488cfd10dc7",
+      "git_blob_sha": "a28c23695c9098d985815f774ff7f119b8434777"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-42",
+      "size": 5800000,
+      "sha256": "1eae52dbb83d38552ad6e8c7b9fda22382470cef6ed65bddfb28097a74baa3e8",
+      "git_blob_sha": "1fc8190230a96ba69c5ef654a88a95756e9cb032"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-43",
+      "size": 5800000,
+      "sha256": "feeb385399422abdbed1d8f8faedc0145351734bd9fa4c2efcdc1481188e10fa",
+      "git_blob_sha": "33aa54db452a0d56ddbeece883fdebfea8f32e33"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-44",
+      "size": 5800000,
+      "sha256": "8a2af9110f562948d52c6c7456cf371896745c3e7c8e418ffe6bda04623bf19b",
+      "git_blob_sha": "0229dfd0d5dfc6ac293bdf4aeed7e725e45b8cf0"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-45",
+      "size": 5800000,
+      "sha256": "5480409704d876eee5568741fd5bd73ff74a1757b78a7231509f03909eb0ab8c",
+      "git_blob_sha": "384412c954b4809c55f94ffd55a09dac7823e1e5"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-46",
+      "size": 5800000,
+      "sha256": "29a4e4c79693438d89b0480d11ad6e52f36e6806df9e3e2b5f7b34414daf05a3",
+      "git_blob_sha": "19746351e16ee8c3cafc8874ae2269829b0be495"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-47",
+      "size": 5800000,
+      "sha256": "17e1d5fd4d29ccd89c4a1018c6550c1556a156f78b3c12f4588fb7a145f47baf",
+      "git_blob_sha": "aa0b9dd047fcbeb6b94bcfdeb13f1cfb16082c22"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-48",
+      "size": 5800000,
+      "sha256": "788858e8469b9632ae1e9a9c3e60ae82377fdd05beaedcc089ade0bb74b6e68c",
+      "git_blob_sha": "eafe22b8be31ae9182c0091f04c05ec3e5a332e7"
+    },
+    {
+      "name": "ARC-Full-Data-2026-12-22.tar.gz.arcenc.part-49",
+      "size": 224209,
+      "sha256": "7f37371908a0eb3e2381a0ff7d5cceaa9c0913dc1776382a34367688e9f9908c",
+      "git_blob_sha": "491a5d1e60e0cfd1d09be0b3b04ed430481bab23"
+    }
+  ]
+}

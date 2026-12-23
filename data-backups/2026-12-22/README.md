@@ -1,7 +1,25 @@
-# ARC encrypted backup — December 22, 2026
+# ARC encrypted data backups — December 22, 2026
 
-Backup taken 22:26 Philippine time. This repository is private. Ciphertext only; the encryption key is not stored here and must be obtained separately from the owner. Do not give access to the backup or key to unapproved people.
+Backup captured at 22:26 Philippine time on December 22. This private repository contains **ciphertext only**; the AES-256-GCM key is held separately by the owner and is never stored in Git, its history, or logs. This is yesterday's verified backup, not a confirmed December 23 capture.
 
-The database folder contains the complete encrypted SQLite reconstruction from the ARC export (51 tables, 133,708 records, integrity check OK, zero foreign-key discrepancies). This is **not** a direct host-provider SQL dump; temporary auth/reset tables and payment proof images were excluded. The full authoritative application restore archive (51 tables + 102 media objects) is complete in the owner-only Drive backup, and its GitHub transfer is ongoing. The [owner-only restoration instructions](https://docs.google.com/document/d/1YaQuFzmAEL8Ug4smWLueW-CtI7C9N8LC/edit) contain the Drive fallback.
+## Full authoritative application backup
 
-Reassemble locally with Python 3.11+: `python3 restore_cipher_parts.py database/manifest.json ARC-Database-2026-12-22.sqlite.gz.arcenc`. The script verifies every part and the complete encrypted SHA256. For authenticated verification use `python3 arc_restore_cipher.py verify ARC-Database-2026-12-22.sqlite.gz.arcenc /path/to/owner-controlled-key.hex` with Python cryptography installed. Only decrypt in an isolated secured environment; do not restore to production without owner authorization. Key never belongs in Git, logs, or chat.
+The `full/` directory contains 50 complete ciphertext parts covering 51 tables and 102 media objects. The `manifest.json` records part size, SHA256 and Git blob SHA, plus final encrypted archive checksum and byte count. Parts are ordered slices of one encrypted archive; they are not separately decryptable.
+
+```sh
+cd data-backups/2026-12-22
+python3 restore_cipher_parts.py full/manifest.json ARC-Full-Data-2026-12-22.tar.gz.arcenc
+# Owner provides the separate key. Keep it out of this repository.
+python3 arc_restore_cipher.py verify ARC-Full-Data-2026-12-22.tar.gz.arcenc /path/to/owner-controlled-key.hex
+```
+
+If authorized to decrypt in an isolated secured staging environment, use the helper's `decrypt` mode with a new output filename. Requires Python 3.11+ and the cryptography package. Never decrypt into a shared folder or restore to production without owner's explicit approval.
+
+## Encrypted SQLite reconstruction
+
+The `database/` directory has six complete ciphertext parts and its own manifest. This SQLite reconstruction of the same export has 51 tables, 133,708 records, integrity check OK and zero foreign-key discrepancies. It is not a direct hosting-provider SQL dump, and excludes temporary auth/reset tables and payment proof image files. It is a secondary portability aid, not a substitute for the authoritative full application backup. Reassemble using:
+```sh
+python3 restore_cipher_parts.py database/manifest.json ARC-Database-2026-12-22.sqlite.gz.arcenc
+```
+
+Owner-only [Drive restore instructions and backup fallback](https://docs.google.com/document/d/1YaQuFzmAEL8Ug4smWLueW-CtI7C9N8LC/edit). No access grants, live changes, credentials or keys are included in these commits. Keep the repository private and do not give backup access to a hosting provider or developer until the owner authorizes their access.
