@@ -1,0 +1,45 @@
+{
+  "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc",
+  "bytes": 29923137,
+  "sha256": "57893a95e0f45c97362e567ed5e2f84f4648a6bf5ee9decb748228f89d343e25",
+  "format": "ARCENC1 AES-256-GCM",
+  "notes": "SQLite reconstruction of Dec 22 ARC export: 51 tables, 133708 records, integrity OK, no foreign-key discrepancies. Not a direct provider dump; excludes temporary auth session/reset tables and payment proof image files. Use full app backup as authoritative.",
+  "parts": [
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-00",
+      "size": 5800000,
+      "sha256": "3eb8d7d33b0512ab2d7ab5dccf038222189ca2a8439d8985cdee56f4c09dbe34",
+      "git_blob_sha": "243f436e18c7d7a12afe9fd6406af464a083a4a8"
+    },
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-01",
+      "size": 5800000,
+      "sha256": "5606337ee7bb831971dd7f303dda168324ee952bc2849ebfffd256c57b99cabf",
+      "git_blob_sha": "c95a12950156db84ec6d8bd496b8f79284ba8231"
+    },
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-02",
+      "size": 5800000,
+      "sha256": "74782df08d056af016e943c4f440cbfa4eadb206be088ecc683152e82b6d0991",
+      "git_blob_sha": "96922b5f5534be8d77399d33ace5269fb519bbae"
+    },
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-03",
+      "size": 5800000,
+      "sha256": "3d09cbb509a167f92417d9ad117810267d7aced08b44d9d8565f28156ec54f63",
+      "git_blob_sha": "87def575f2b5c49614a3224cc7c8b40933ccad0f"
+    },
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-04",
+      "size": 5800000,
+      "sha256": "8c7c94f63916961faa382bb307adf000c477a4a95bae559837f12466717c9717",
+      "git_blob_sha": "eee50a32cedb81157ed3f4e03dc9e9a7100b77a5"
+    },
+    {
+      "name": "ARC-Database-2026-12-22.sqlite.gz.arcenc.part-05",
+      "size": 923137,
+      "sha256": "a390c0721a632fb9b24ef762ef928fd830dcadbcb2def109936565cea1985471",
+      "git_blob_sha": "6d551da8d9efeac5a3b048156d785f9c757ad79a"
+    }
+  ]
+}

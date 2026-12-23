@@ -1,0 +1,7 @@
+# ARC encrypted backup — December 22, 2026
+
+Backup taken 22:26 Philippine time. This repository is private. Ciphertext only; the encryption key is not stored here and must be obtained separately from the owner. Do not give access to the backup or key to unapproved people.
+
+The database folder contains the complete encrypted SQLite reconstruction from the ARC export (51 tables, 133,708 records, integrity check OK, zero foreign-key discrepancies). This is **not** a direct host-provider SQL dump; temporary auth/reset tables and payment proof images were excluded. The full authoritative application restore archive (51 tables + 102 media objects) is complete in the owner-only Drive backup, and its GitHub transfer is ongoing. The [owner-only restoration instructions](https://docs.google.com/document/d/1YaQuFzmAEL8Ug4smWLueW-CtI7C9N8LC/edit) contain the Drive fallback.
+
+Reassemble locally with Python 3.11+: `python3 restore_cipher_parts.py database/manifest.json ARC-Database-2026-12-22.sqlite.gz.arcenc`. The script verifies every part and the complete encrypted SHA256. For authenticated verification use `python3 arc_restore_cipher.py verify ARC-Database-2026-12-22.sqlite.gz.arcenc /path/to/owner-controlled-key.hex` with Python cryptography installed. Only decrypt in an isolated secured environment; do not restore to production without owner authorization. Key never belongs in Git, logs, or chat.
