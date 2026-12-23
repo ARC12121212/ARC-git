@@ -1,0 +1,461 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792936326529,
+      "tag": "0000_brave_johnny_storm",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792937748642,
+      "tag": "0001_first_steve_rogers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792937826175,
+      "tag": "0002_flaky_killraven",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1792969700365,
+      "tag": "0003_parched_malcolm_colcord",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793033686813,
+      "tag": "0004_skinny_marauders",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1793035428945,
+      "tag": "0005_smooth_switch",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1793043386057,
+      "tag": "0006_silly_the_hood",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1793049623361,
+      "tag": "0007_careless_carnage",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1793139166089,
+      "tag": "0008_dry_the_professor",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1793163242676,
+      "tag": "0009_lush_black_tom",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1793203853622,
+      "tag": "0010_crazy_maverick",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1793244342576,
+      "tag": "0011_admin_bundles",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1793310000000,
+      "tag": "0012_delete_codes",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1793664000000,
+      "tag": "0013_question_text_edits",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1793665000000,
+      "tag": "0014_kenneth_feature_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1793755000000,
+      "tag": "0015_lecture_area_clears",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1793756000000,
+      "tag": "0016_final_coaching",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1793757000000,
+      "tag": "0017_registration_profile",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1793775000000,
+      "tag": "0018_lecture_original_restore",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1793861400000,
+      "tag": "0019_lecture_videos",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1794000000000,
+      "tag": "0020_site_controls",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1794086400000,
+      "tag": "0021_daily_email_default",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1794172800000,
+      "tag": "0022_video_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1794259200000,
+      "tag": "0023_feature_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1794345600000,
+      "tag": "0024_usage_analytics",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1794432800000,
+      "tag": "0025_password_reset",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1794520000000,
+      "tag": "0026_evaluations",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1795222800000,
+      "tag": "0027_video_playlists",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1795452181000,
+      "tag": "0028_review_session_issuance",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1795685585029,
+      "tag": "0029_restore_kenneth_display_name",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1795685812741,
+      "tag": "0030_remove_duplicate_kenneth_progress",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "6",
+      "when": 1795720278104,
+      "tag": "0031_analytics_multiplier_range",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "6",
+      "when": 1795727143188,
+      "tag": "0032_question_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "6",
+      "when": 1795774307018,
+      "tag": "0033_woozy_blue_shield",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "6",
+      "when": 1796601065791,
+      "tag": "0034_volatile_bloodscream",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "6",
+      "when": 1796636727352,
+      "tag": "0035_productive_emma_frost",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "6",
+      "when": 1796677262043,
+      "tag": "0036_safe_the_executioner",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "6",
+      "when": 1796691591826,
+      "tag": "0037_analytics_multiplier_80_100",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "6",
+      "when": 1796726439084,
+      "tag": "0038_announcement_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "6",
+      "when": 1796793720000,
+      "tag": "0039_kauban_countdown",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "6",
+      "when": 1796799125774,
+      "tag": "0040_reviewee_engagement",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "6",
+      "when": 1796836200000,
+      "tag": "0041_analytics_walk_entry",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "6",
+      "when": 1797026063501,
+      "tag": "0042_arc_recovery_journal",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "6",
+      "when": 1797337612590,
+      "tag": "0043_oval_fallen_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "6",
+      "when": 1797498000000,
+      "tag": "0044_membership_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "6",
+      "when": 1797498000001,
+      "tag": "0045_membership_upgrade_credit",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "6",
+      "when": 1797498000002,
+      "tag": "0046_membership_qr_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "6",
+      "when": 1797498000003,
+      "tag": "0047_membership_class_discount",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "6",
+      "when": 1797498000004,
+      "tag": "0048_membership_payment_balance",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "6",
+      "when": 1797498000005,
+      "tag": "0049_membership_premium_class_discount",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "6",
+      "when": 1797498000006,
+      "tag": "0050_membership_basic_200",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "6",
+      "when": 1797498000007,
+      "tag": "0051_one_active_review_signin",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "6",
+      "when": 1797498000008,
+      "tag": "0052_disable_deepblossom_asset_transfer",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "6",
+      "when": 1797498000009,
+      "tag": "0053_open_deepblossom_after_maintenance",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "6",
+      "when": 1797498000010,
+      "tag": "0054_enforce_paid_study_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "6",
+      "when": 1797498000011,
+      "tag": "0055_premium_only_checkout",
+      "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "6",
+      "when": 1797498000012,
+      "tag": "0056_archive_two_membership_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "6",
+      "when": 1797498000013,
+      "tag": "0057_membership_payment_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "6",
+      "when": 1797498000014,
+      "tag": "0058_membership_proof_matching",
+      "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "6",
+      "when": 1797498000015,
+      "tag": "0059_membership_backup_restore",
+      "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "6",
+      "when": 1797498000016,
+      "tag": "0060_owner_login_once",
+      "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "6",
+      "when": 1797498000017,
+      "tag": "0061_approved_browsers",
+      "breakpoints": true
+    },
+    {
+      "idx": 62,
+      "version": "6",
+      "when": 1797498000018,
+      "tag": "0062_device_support",
+      "breakpoints": true
+    },
+    {
+      "idx": 63,
+      "version": "6",
+      "when": 1797498000019,
+      "tag": "0063_two_approved_devices",
+      "breakpoints": true
+    },
+    {
+      "idx": 64,
+      "version": "6",
+      "when": 1797498000020,
+      "tag": "0064_one_active_saved_browser",
+      "breakpoints": true
+    }
+  ]
+}

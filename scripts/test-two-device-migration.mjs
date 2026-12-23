@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync,readdirSync} from 'node:fs';
+const db=new DatabaseSync(':memory:');
+db.exec('PRAGMA foreign_keys=ON');
+const migrations=readdirSync('drizzle').filter(f=>f.endsWith('.sql')).sort();
+for(const f of migrations.filter(f=>f<'0063'))db.exec(readFileSync('drizzle/'+f,'utf8'));
+db.exec("INSERT INTO access_requests(id,email,name,status,requested_at,updated_at,activated_at,password_hash,password_salt) VALUES('legacy','legacy@example.invalid','Legacy','approved',1,2,1,'fixture','fixture'); INSERT INTO approved_browsers VALUES('legacy','prior-hash','Original browser',3); INSERT INTO review_sessions(token_hash,request_id,expires_at,verified_at,issued_at) VALUES('old-session','legacy',9999999999,4,4); INSERT INTO study_accounts(account_id,updated_at) VALUES('legacy',5); INSERT INTO study_records VALUES('legacy','progress','{}');");
+const before=db.prepare("SELECT * FROM access_requests WHERE id='legacy'").get();
+db.exec(readFileSync('drizzle/0063_two_approved_devices.sql','utf8'));
+assert.deepEqual(db.prepare("SELECT * FROM access_requests WHERE id='legacy'").get(),before);
+assert.equal(db.prepare("SELECT browser_hash FROM approved_browser_devices WHERE account_id='legacy'").get().browser_hash,'prior-hash');
+assert.equal(db.prepare("SELECT browser_hash FROM review_sessions WHERE token_hash='old-session'").get().browser_hash,'prior-hash');
+assert.equal(db.prepare("SELECT value_json FROM study_records WHERE account_id='legacy'").get().value_json,'{}');
+db.exec("INSERT INTO approved_browser_devices VALUES('legacy','new-hash','Second browser',6); INSERT INTO review_sessions(token_hash,request_id,expires_at,verified_at,issued_at,browser_hash) VALUES('second-session','legacy',9999999999,6,6,'new-hash')");
+assert.equal(db.prepare("SELECT COUNT(*) n FROM review_sessions WHERE request_id='legacy'").get().n,2);
+assert.throws(()=>db.exec("INSERT INTO approved_browser_devices VALUES('legacy','third-hash','Third browser',7)"),/Maximum device limit reached/);
+console.log('Existing registration, password, session and study progress preserved; second session allowed; third database registration denied.');
+
+// Upgrade an existing two-device account without removing its saved browsers or progress.
+db.exec(readFileSync('drizzle/0064_one_active_saved_browser.sql','utf8'));
+assert.equal(db.prepare("SELECT COUNT(*) n FROM review_sessions WHERE request_id='legacy'").get().n,1);
+assert.equal(db.prepare("SELECT token_hash FROM review_sessions WHERE request_id='legacy'").get().token_hash,'second-session');
+assert.equal(db.prepare("SELECT COUNT(*) n FROM approved_browser_devices WHERE account_id='legacy'").get().n,2);
+assert.equal(db.prepare("SELECT value_json FROM study_records WHERE account_id='legacy'").get().value_json,'{}');
+db.exec("INSERT INTO review_sessions(token_hash,request_id,expires_at,verified_at,issued_at,browser_hash) VALUES('return-session','legacy',9999999999,8,8,'prior-hash')");
+assert.equal(db.prepare("SELECT token_hash FROM review_sessions WHERE request_id='legacy'").get().token_hash,'return-session');
+db.exec("INSERT INTO review_sessions(token_hash,request_id,expires_at,issued_at,browser_hash) VALUES('pending-session','legacy',9999999999,9,'new-hash')");
+assert.equal(db.prepare("SELECT COUNT(*) n FROM review_sessions WHERE request_id='legacy' AND verified_at IS NOT NULL").get().n,1);
+db.exec("UPDATE review_sessions SET verified_at=9 WHERE token_hash='pending-session'");
+assert.equal(db.prepare("SELECT token_hash FROM review_sessions WHERE request_id='legacy'").get().token_hash,'pending-session');
+console.log('PASS cutover retains latest active session, both browser registrations and saved progress; sign-in and verification atomically replace prior sessions.');

@@ -1,0 +1,87 @@
+/* ARC learner low-stimulation theme. Only surface paint changes; no element or
+   text opacity, type, dimensions, data, feature, or permission changes. */
+#app.arc-muted-surfaces{
+ --card:rgba(36,36,36,.25);
+ --arc-muted-raised:rgba(48,48,46,.25);
+ --arc-muted-feature:rgba(36,36,36,.50);
+ --arc-muted-focus:rgba(36,36,36,.40);
+ --arc-muted-warm:rgba(48,42,32,.25);
+ --arc-muted-solid:color-mix(in srgb,#242424 25%,var(--paper));
+ --arc-muted-gold:rgba(216,182,101,.20);
+}
+/* Keep fixed navigation opaque so content cannot show through on mobile. */
+#app.arc-muted-surfaces .sidebar{background:color-mix(in srgb,#141414 25%,var(--paper))!important}
+#app.arc-muted-surfaces .topbar{background:color-mix(in srgb,#191919 25%,var(--paper))}
+#app.arc-muted-surfaces .side-nav a.active,
+#app.arc-muted-surfaces .side-nav a:hover{background:rgba(36,36,36,.25)}
+#app.arc-muted-surfaces :is(.top-right>.tag,.avatar,.area-icon,.arc-account-initials){background:var(--arc-muted-warm)}
+/* Page shells, library cards and exam tiles use the shared 25% card token.
+   Explicit surfaces that predate the common token are covered here. */
+#app.arc-muted-surfaces :is(.study-progress>div,.quote-panel,.notice,.area-card,.hy-area-card,.hy-empty,.hy-entry,.hy-lecture-body,.hy-exam-record,.hy-result-source,.arc-companion-account,.arc-pet-bardagulan,.arc-pet,.arc-compare,.arc-payment-summary,.arc-checkout-instructions,.arc-member-titles li,.arc-member-nav a,.arc-checkout-option,.arc-compare-table .arc-compare-divider>*){
+ background:var(--card)!important;
+}
+#app.arc-muted-surfaces :is(.context,.draft-option,.keypoint,.hy-toolbar,.hy-feature,.hy-area-link,.hy-test-rationale,.profile-notice,.tos-reading,.full-subject,.evidence-passage,.note,.reading blockquote,.lecture-coverage-note,.video-library-filters button,.arc-payment-summary-top,.arc-balance-prompt){
+ background:var(--arc-muted-raised);
+}
+#app.arc-muted-surfaces :is(.note,.reading blockquote,.lecture-coverage-note,.arc-payment-summary-top,.arc-balance-prompt,.exam-banner,.exam-timer,.arc-member-pill){
+ background:var(--arc-muted-warm);
+}
+#app.arc-muted-surfaces :is(.arc-journey .journey-hero,.journey-rank-hero,.journey-conquest,.journey-career-banner,.journey-rank-current,.journey-rank-sheet,.journey-world,.journey-stage,.journey-badge,.journey-primary-tabs,.journey-secondary-tabs,.journey-rank-sheet li,.journey-rank-number,.journey-topic-zone-list,.journey-earned-grid li a,.journey-season-node,.journey-outline-link,.journey-streak-week li,.journey-mission-board li>a,.journey-mission-done,.journey-reward-count,.arc-premium-card){
+ background:var(--card)!important;
+}
+#app.arc-muted-surfaces :is(.journey-rank-sheet [data-state=current],.journey-rank-sheet [data-state=next],.journey-zone,.journey-secondary-tabs a[aria-current=page],.journey-hub-tabs a[aria-current=page]){background:var(--arc-muted-warm)!important}
+#app.arc-muted-surfaces .journey-zone{background:color-mix(in srgb,var(--zone-bg,var(--card)) 25%,transparent)!important}
+#app.arc-muted-surfaces :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),textarea,select){background-color:rgba(28,28,26,.25)}
+#app.arc-muted-surfaces .progress{background:rgba(55,51,41,.25)}
+/* Preserve the current question's transparent writing surface and the
+   already-muted choices, including their correct/incorrect feedback. */
+#app.arc-muted-surfaces.arc-exam-ui-preview :is(.exam-attempt,.arc-lec-attempt) .question.panel{
+ background:transparent
+}
+#app.arc-muted-surfaces .qnums :is(button.answered,button.review-correct,a.review-correct),#app.arc-muted-surfaces .tag.checked{
+ background:rgba(33,54,39,.25)
+}
+#app.arc-muted-surfaces .qnums :is(button.review-wrong,a.review-wrong),#app.arc-muted-surfaces .tag.red{
+ background:rgba(65,35,41,.25)
+}
+#app.arc-muted-surfaces .tag.pending{background:var(--arc-muted-warm)}
+/* Dim filled actions while leaving readable foregrounds; not switches,
+   progress fills, artwork, identity cards, QR codes or video imagery. */
+#app.arc-muted-surfaces :is(.btn:not(.secondary):not(.light):not(.dark),.journey-primary-tabs a[aria-current=page],.hy-deck-nav a[aria-current],.arc-install-action){
+ background:var(--arc-muted-gold)!important;color:var(--gold)!important
+}
+#app.arc-muted-surfaces .btn.dark:not(.question-actions>.btn){background:var(--card)}
+#app.arc-muted-surfaces.arc-exam-ui-preview :is(.exam-attempt,.arc-lec-attempt,.hy-exam-question,.reading) .question-actions>.btn{
+ background:transparent!important;
+}
+#app.arc-muted-surfaces :is(.report-bell-panel,.draft-notice-panel,.arc-video-dialog,.coaching-dialog,.lecture-video-dialog,.arc-video-file-links,.arc-drive-speed,.arc-drive-error){
+ background:var(--arc-muted-solid)
+}
+#app.arc-muted-surfaces .arc-video-dialog .arc-video-bottom-strip{background:var(--arc-muted-solid)}
+#app.arc-muted-surfaces .arc-install-strip{background:var(--arc-muted-warm)}
+/* The native QR, reviewee ID, illustrations, and video frame deliberately
+   retain their original colors and opaque image/document canvas. */
+/* A ring's centre and floating panels must stay opaque over other content. */
+#app.arc-muted-surfaces .arc-exam-ring::before{background:var(--arc-muted-solid)}
+#app.arc-muted-surfaces :is(.arc-install-stack){background:var(--paper)}
+
+/* Preserve the two original dashboard highlights, including their nested
+   surfaces. Their existing theme.css backgrounds and hero gradient win. */
+#app.arc-muted-surfaces :is(.hero,.rating-panel){
+ --card:#242424;
+}
+
+/* Selective hierarchy: a reading or resume card can be stronger than a
+   repeated list tile. Controls and nested details remain muted. */
+#app.arc-muted-surfaces :is(.tracker-summary,.lecture-last-card,.flashcard,.journey-profile-radar,.journey-diagnostic,.journey-intelligence,.arc-preview-question-summary){
+ background:var(--arc-muted-feature)!important;
+}
+#app.arc-muted-surfaces :is(.qnav.panel,.arc-pet,.arc-companion-account,.arc-payment-summary){
+ background:var(--arc-muted-focus)!important;
+}
+#app.arc-muted-surfaces :is(.tracker-stat,.study-progress>div,.journey-stat,.journey-badge){
+ background:var(--card);
+}
+#app.arc-muted-surfaces :is(.video-library-filters button,.hy-area-link,.arc-member-nav a,.arc-member-titles li){
+ background:var(--card)
+}
